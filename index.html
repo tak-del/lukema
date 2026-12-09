@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lukema — Tietosuojaseloste / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #12151b;
+      --surface: #1b2029;
+      --border: #2a313e;
+      --text: #f3f5f8;
+      --muted: #9aa4b4;
+      --primary: #ea580c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 28px 16px 64px;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.35rem;
+      letter-spacing: -0.02em;
+    }
+    .dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 4px;
+      background: var(--primary);
+      display: inline-block;
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--primary);
+      color: #fff;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 22px;
+    }
+    h1 {
+      font-size: 1.55rem;
+      margin: 0 0 6px;
+      letter-spacing: -0.02em;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-bottom: 20px;
+    }
+    h2 {
+      font-size: 1.08rem;
+      margin: 22px 0 6px;
+      color: #fff;
+    }
+    p, li {
+      color: #d6dce6;
+      font-size: 0.95rem;
+      margin: 6px 0;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 6px 0;
+    }
+    .hidden { display: none; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.84rem;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand"><span class="dot"></span> Lukema</div>
+      <div class="lang-switch" role="tablist">
+        <button id="btn-fi" class="lang-btn active" onclick="setLang('fi')">Suomi</button>
+        <button id="btn-en" class="lang-btn" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <main id="sec-fi" class="card">
+      <h1>Tietosuojaseloste</h1>
+      <div class="updated">Päivitetty: 9.12.2026</div>
+
+      <p><strong>Lukema</strong> on suomalainen polttoainehintojen ja ajoneuvon kulutuksen seurantasovellus. Suunnittelemme sovelluksen niin, että sitä voi käyttää ilman käyttäjätiliä tai henkilötietojen luovuttamista.</p>
+
+      <h2>1. Ei rekisteröitymistä tai henkilötietoja</h2>
+      <p>Lukema ei kerää nimeäsi, sähköpostiosoitettasi, puhelinnumeroasi tai maksukorttitietojasi. Taustapalvelu käyttää satunnaista anonyymiä laitetunnistetta ainoastaan roskapostin ja virheellisten hintailmoitusten estämiseen.</p>
+
+      <h2>2. Kamera ja tekstintunnistus (OCR)</h2>
+      <ul>
+        <li>Hintatolppien, tankkausmittareiden ja kuittien tekstintunnistus suoritetaan suoraan puhelimessasi (Apple Vision / Google ML Kit).</li>
+        <li><strong>Oletuksena kuvia ei tallenneta eikä lähetetä palvelimelle.</strong></li>
+        <li>Jos kytket Asetuksista erikseen päälle vapaaehtoisen <em>"Auta parantamaan tunnistusta"</em> -valinnan, sovellus pienentää tolppa- ja mittarikuvat, poistaa niistä EXIF-sijainti- ja kameratiedot ja lähettää ne yksityiseen kehityskansioon tunnistusalgoritmien ja -mallien kehittämistä varten. Kuiteiksi tunnistetut kuvat ohitetaan, ja kuvia säilytetään kehitys- ja koulutuskäytössä niin kauan kuin se on tunnistuksen kehittämiseksi tarpeen.</li>
+      </ul>
+
+      <h2>3. Sijaintitiedot</h2>
+      <p>Sijaintia käytetään vain sovelluksen ollessa auki lähimpien polttoaineasemien näyttämiseen kartalla sekä aseman kohdistamiseen hintaa ilmoitettaessa. Lukema ei seuraa sijaintiasi taustalla eikä tallenna ajoreittejäsi.</p>
+
+      <h2>4. Kulutusloki ja ajoneuvotiedot</h2>
+      <p>Autotalliin syöttämäsi ajoneuvot ja tankkausmerkinnät tallennetaan paikallisesti omaan laitteeseesi, ja voit viedä tai poistaa ne milloin tahansa sovelluksesta.</p>
+
+      <h2>5. Palaute ja yhteydenotot</h2>
+      <p>Sovelluksen <em>Lähetä palaute</em> -lomakkeella lähetetyt viestit tallentuvat tietokantaan yhdessä sovellusversion ja käyttöjärjestelmätiedon kanssa kehitystä varten. Älä kirjoita palauteviestiin arkaluonteisia henkilötietoja.</p>
+    </main>
+
+    <main id="sec-en" class="card hidden">
+      <h1>Privacy Policy</h1>
+      <div class="updated">Last updated: December 9, 2026</div>
+
+      <p><strong>Lukema</strong> is a fuel price comparison and vehicle fuel-consumption tracking app. Lukema is designed to work without user accounts or personal data collection.</p>
+
+      <h2>1. No Accounts or Personal Identifiers</h2>
+      <p>Lukema does not collect your name, email address, phone number, or payment card details. An anonymous random device session ID is used solely to prevent spam and validate community price updates.</p>
+
+      <h2>2. Camera &amp; On-Device OCR</h2>
+      <ul>
+        <li>Optical character recognition (OCR) of price signs, fuel pumps, and receipts runs directly on your device (Apple Vision / Google ML Kit).</li>
+        <li><strong>By default, no photos are stored or uploaded to any server.</strong></li>
+        <li>If you explicitly enable the optional <em>"Help improve recognition"</em> toggle in Settings, resized and EXIF-stripped sign and pump photos are uploaded to a private developer-only storage bucket to train and improve recognition models. Photos detected as receipts are skipped, and training samples are retained for as long as needed for recognition model development and testing.</li>
+      </ul>
+
+      <h2>3. Location Data</h2>
+      <p>Foreground location is used only while using the app to show nearby stations on the map and match the nearest station when reporting prices. Lukema never tracks your location in the background or records driving routes.</p>
+
+      <h2>4. Fuel Log &amp; Garage Data</h2>
+      <p>Your vehicle profiles and refuel logs are stored locally on your device and can be exported to CSV or deleted at any time.</p>
+
+      <h2>5. Feedback</h2>
+      <p>Messages sent via the in-app <em>Send feedback</em> form are stored with app version and device platform metadata for product improvement. Please do not include sensitive personal information in feedback messages.</p>
+    </main>
+
+    <footer>Lukema &copy; 2026</footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var isEn = lang === 'en';
+      document.documentElement.lang = isEn ? 'en' : 'fi';
+      document.getElementById('sec-fi').classList.toggle('hidden', isEn);
+      document.getElementById('sec-en').classList.toggle('hidden', !isEn);
+      document.getElementById('btn-fi').classList.toggle('active', !isEn);
+      document.getElementById('btn-en').classList.toggle('active', isEn);
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('en')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
